@@ -1,0 +1,14 @@
+Origin: ArchiveWave
+Label: ArchiveWave iOS Repository
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: ArchiveWave packages for jailbroken iOS devices
+Date: Thu, 10 Dec 2026 20:06:48 GMT
+SHA1:
+ 6f648c432a543a3c93f3da08867c30df44849729 954 Packages
+ 1d7092dfc8eac35739d1bcc8509082d1a8cebcfd 520 Packages.gz
+SHA256:
+ 595aeac9e2000707c122fc9350180b9e027e83adce03fb9180ec7b576fb13c41 954 Packages
+ 0014064eae117080cd82a2518807676b428fe79f3818a8c834d777b0157c97cf 520 Packages.gz
